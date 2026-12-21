@@ -1,0 +1,260 @@
+Date: 26/4/2026
+Time: 23:35
+Phone Number: +01142141090
+Message: Smart Parking AlertDear Yousef Hany,Thank you for using Smart Parking!Your plate: QQR-456Best regards,Smart Parking Team
+--------------------
+Date: 26/4/2026
+Time: 23:36
+Phone Number: +01142141090
+Message: Smart Parking AlertDear Yousef Hany,Thank you for using Smart Parking!Your plate: QQR-456Best regards,Smart Parking Team
+--------------------
+Date: 27/4/2026
+Time: 0:19
+Phone Number: +01142141090
+Message: Smart Parking AlertWelcome! Your parking spot is S2 on Floor 1. Plate: AAA-1111. Enjoy your stay! 🅿️
+--------------------
+Date: 27/4/2026
+Time: 0:20
+Phone Number: +01142141090
+Message: Smart Parking AlertPayment Successful! ✅Plate: AAA-1111Duration: 1 minsAmount: 0.08 EGPMethod: CashThank you for choosing Smart Parking! 🅿️
+--------------------
+Date: 27/4/2026
+Time: 0:27
+Phone Number: +01117969655
+Message: Smart Parking AlertWelcome! Your parking spot is S2 on Floor 1. Plate: XYZ-789. Enjoy your stay! 🅿️
+--------------------
+Date: 27/4/2026
+Time: 0:29
+Phone Number: +01117969655
+Message: Smart Parking AlertDear Youseffffff,Thank you for using Smart Parking!Your plate: XYZ-789Best regards,Smart Parking Team
+--------------------
+Date: 27/4/2026
+Time: 0:32
+Phone Number: +01117969655
+Message: Smart Parking AlertDear Youseffffff,Thank you for using Smart Parking!Your plate: XYZ-789Best regards,Smart Parking Team
+--------------------
+Date: 27/4/2026
+Time: 0:37
+Phone Number: +2001117969655
+Message: Smart Parking AlertWelcome! Your parking spot is S1 on Floor 1. Plate: XYZ-789. Enjoy your stay! 🅿️
+--------------------
+Date: 27/4/2026
+Time: 0:38
+Phone Number: +2001117969655
+Message: Smart Parking AlertPayment Successful! ✅Plate: XYZ-789Duration: 1 minsAmount: 0.08 EGPMethod: CashThank you for choosing Smart Parking! 🅿️
+--------------------
+Date: 27/4/2026
+Time: 0:40
+Phone Number: +2001111391070
+Message: Smart Parking AlertWelcome! Your parking spot is S3 on Floor 1. Plate: EEE-666. Enjoy your stay! 🅿️
+--------------------
+Date: 27/4/2026
+Time: 0:40
+Phone Number: +2001142141090
+Message: Smart Parking AlertWelcome! Your parking spot is S1 on Floor 1. Plate: QQR-456. Enjoy your stay! 🅿️
+--------------------
+Date: 27/4/2026
+Time: 0:40
+Phone Number: +2001111391070
+Message: Smart Parking AlertPayment Successful! ✅Plate: EEE-666Duration: 1 minsAmount: 0.08 EGPMethod: CashThank you for choosing Smart Parking! 🅿️
+--------------------
+Date: 27/4/2026
+Time: 0:42
+Phone Number: +2001111391070
+Message: Smart Parking AlertPayment Successful! ✅Plate: EEE-666Duration: 2 minsAmount: 0.17 EGPMethod: FawryThank you for choosing Smart Parking! 🅿️
+--------------------
+Date: 27/4/2026
+Time: 0:44
+Phone Number: +2001117969655
+Message: Smart Parking AlertWelcome! Your parking spot is S1 on Floor 1. Plate: XYZ-789. Enjoy your stay! 🅿️
+--------------------
+Date: 27/4/2026
+Time: 0:55
+Phone Number: +2001117969655
+Message: Smart Parking AlertWelcome to Smart Parking! 🅿️🚗 Plate: XYZ-789📍 Spot: S1 (Floor 1)⏰ Entry: 12:55 AMEnjoy your stay!
+--------------------
+Date: 27/4/2026
+Time: 0:56
+Phone Number: +2001117969655
+Message: Smart Parking AlertPayment Successful! ✅Plate: XYZ-789Duration: 1 minsAmount: 0.08 EGPMethod: Visa📄 View Digital Receipt:http://192.168.1.3:5000/receipt/XYZ-789Thank you for choosing Smart Parking! 🅿️
+--------------------
+Date: 27/4/2026
+Time: 0:57
+Phone Number: +2001117969655
+Message: Smart Parking AlertDear Youseffffff,Thank you for using Smart Parking!Your plate: XYZ-789Best regards,Smart Parking Team
+--------------------
+Date: 27/4/2026
+Time: 1:3
+Phone Number: +2001142141090
+Message: Smart Parking AlertPayment Successful! ✅Plate: FFF-777Amount: 0.08 EGP📄 Download Your Official PDF Receipt:http://192.168.1.3:5000/receipt/FFF-777Thank you for choosing Smart Parking! 🅿️
+--------------------
+Date: 27/4/2026
+Time: 1:9
+Phone Number: +2001142141090
+Message: Smart Parking AlertPayment Successful! ✅Plate: AAA-1111Amount: 0.08 EGP📄 Download Your Official PDF Receipt:http://192.168.1.3:5000/receipt/AAA-1111Thank you for choosing Smart Parking! 🅿️
+--------------------
+Date: 27/4/2026
+Time: 1:13
+Phone Number: +2001142141090
+Message: Smart Parking AlertWelcome to Smart Parking! 🅿️🚗 Plate: AAA-1111📍 Spot: S1 (Floor 1)⏰ Entry: 01:13 AMEnjoy your stay!
+--------------------
+Date: 27/4/2026
+Time: 1:15
+Phone Number: +2001142141090
+Message: Smart Parking AlertPayment Successful! ✅Plate: AAA-1111Amount: 0.08 EGP📄 Download Your Official PDF Receipt:http://192.168.1.3:5000/receipt/AAA-1111Thank you for choosing Smart Parking! 🅿️
+--------------------
+Date: 27/4/2026
+Time: 1:20
+Phone Number: +1142141090
+Message: Smart Parking AlertWelcome to Smart Parking! 🅿️🚗 Plate: PPP-111📍 Spot: S2 (Floor 1)⏰ Entry: 01:19 AMEnjoy your stay!
+--------------------
+Date: 27/4/2026
+Time: 1:22
+Phone Number: +2001111391070
+Message: Smart Parking AlertWelcome to Smart Parking! 🅿️🚗 Plate: EEE-666📍 Spot: S1 (Floor 1)⏰ Entry: 01:22 AMEnjoy your stay!
+--------------------
+Date: 27/4/2026
+Time: 1:23
+Phone Number: +2001111391070
+Message: Smart Parking AlertPayment Successful! ✅Plate: EEE-666Amount: 0.08 EGP📄 Download Your Official PDF Receipt:http://192.168.1.3:5000/receipt/EEE-666Thank you for choosing Smart Parking! 🅿️
+--------------------
+Date: 27/4/2026
+Time: 1:29
+Phone Number: +2001142141090
+Message: Smart Parking AlertDear yousef,Thank you for using Smart Parking!Your plate: AAA-1111Best regards,Smart Parking Team
+--------------------
+Date: 27/4/2026
+Time: 1:38
+Phone Number: +1142141090
+Message: Smart Parking AlertPayment Successful! ✅Plate: VIP-002Amount: 0.06 EGP📄 Download Your Official PDF Receipt:http://192.168.1.3:5002/receipt/VIP-002Thank you for choosing Smart Parking! 🅿️
+--------------------
+Date: 27/4/2026
+Time: 1:51
+Phone Number: +2001142141090
+Message: Smart Parking AlertWelcome to Smart Parking! 🅿️🚗 Plate: AAA-1111📍 Spot: S2 (Floor 1)⏰ Entry: 01:51 AMEnjoy your stay!
+--------------------
+Date: 27/4/2026
+Time: 1:52
+Phone Number: +1142141090
+Message: Smart Parking AlertDear yousef Hany ,Thank you for using Smart Parking!Your plate: DDD-555Best regards,Smart Parking Team
+--------------------
+Date: 27/4/2026
+Time: 1:56
+Phone Number: +2001091526177
+Message: Smart Parking AlertPayment Successful! ✅Plate: DDD-555Amount: 0.67 EGP📄 Download Your Official PDF Receipt:http://192.168.1.3:5002/receipt/DDD-555Thank you for choosing Smart Parking! 🅿️
+--------------------
+Date: 27/4/2026
+Time: 2:0
+Phone Number: +2001091526177
+Message: Smart Parking AlertWelcome to Smart Parking! 🅿️🚗 Plate: DDD-555📍 Spot: S1 (Floor 1)⏰ Entry: 02:00 AMEnjoy your stay!
+--------------------
+Date: 27/4/2026
+Time: 11:37
+Phone Number: +2001091526177
+Message: Smart Parking AlertDear islam tamer,Thank you for using Smart Parking!Your plate: DDD-555Best regards,Smart Parking Team
+--------------------
+Date: 27/4/2026
+Time: 11:38
+Phone Number: +2001091526177
+Message: Smart Parking AlertWelcome to Smart Parking! 🅿️🚗 Plate: DDD-555📍 Spot: S1 (Floor 1)⏰ Entry: 11:38 AMEnjoy your stay!
+--------------------
+Date: 27/4/2026
+Time: 11:38
+Phone Number: +2001091526177
+Message: Smart Parking AlertWelcome to Smart Parking! 🅿️🚗 Plate: DDD-555📍 Spot: S1 (Floor 1)⏰ Entry: 11:38 AMEnjoy your stay!
+--------------------
+Date: 28/4/2026
+Time: 14:11
+Phone Number: +2001142141090
+Message: Smart Parking AlertWelcome to Smart Parking! 🅿️🚗 Plate: AAA-1111📍 Spot: S2 (Floor 1)⏰ Entry: 02:11 PMEnjoy your stay!
+--------------------
+Date: 28/4/2026
+Time: 14:12
+Phone Number: +2001142141090
+Message: Smart Parking AlertPayment Successful! ✅Plate: AAA-1111Amount: 0.08 EGP📄 Download Your Official PDF Receipt:http://192.168.1.3:5002/receipt/AAA-1111Thank you for choosing Smart Parking! 🅿️
+--------------------
+Date: 28/4/2026
+Time: 14:13
+Phone Number: +2001025452089
+Message: Smart Parking AlertPayment Successful! ✅Plate: MNO-222Amount: 0.17 EGP📄 Download Your Official PDF Receipt:http://192.168.1.3:5002/receipt/MNO-222Thank you for choosing Smart Parking! 🅿️
+--------------------
+Date: 28/4/2026
+Time: 14:13
+Phone Number: +2001142141090
+Message: Smart Parking AlertWelcome to Smart Parking! 🅿️🚗 Plate: AAA-1111📍 Spot: S1 (Floor 1)⏰ Entry: 02:13 PMEnjoy your stay!
+--------------------
+Date: 28/4/2026
+Time: 16:8
+Phone Number: +2001142141090
+Message: Smart Parking AlertWelcome to Smart Parking! 🅿️🚗 Plate: AAA-1111📍 Spot: S2 (Floor 1)⏰ Entry: 04:08 PMEnjoy your stay!
+--------------------
+Date: 28/4/2026
+Time: 17:19
+Phone Number: +2001142141090
+Message: Smart Parking AlertWelcome to Smart Parking! 🅿️🚗 Plate: DDD-1📍 Spot: S1 (Floor 1)⏰ Entry: 05:19 PMEnjoy your stay!
+--------------------
+Date: 28/4/2026
+Time: 18:28
+Phone Number: +1142141090
+Message: Smart Parking AlertDear Yousef Hany,Thank you for using Smart Parking!Your plate: KKK-987Best regards,Smart Parking Team
+--------------------
+Date: 28/4/2026
+Time: 18:29
+Phone Number: +1142141090
+Message: Smart Parking AlertPayment Successful! ✅Plate: KKK-987Amount: 5.00 EGP📄 Download Your Official PDF Receipt:http://192.168.1.3:5002/receipt/KKK-987Thank you for choosing Smart Parking! 🅿️
+--------------------
+Date: 29/4/2026
+Time: 13:12
+Phone Number: +2001091526177
+Message: Smart Parking AlertWelcome to Smart Parking! 🅿️🚗 Plate: DDD-555📍 Spot: S3 (Floor 1)⏰ Entry: 01:12 PMEnjoy your stay!
+--------------------
+Date: 29/4/2026
+Time: 13:56
+Phone Number: +1142141090
+Message: Smart Parking AlertDear Yousef Hany,Thank you for using Smart Parking!Your plate: KKK-987Best regards,Smart Parking Team
+--------------------
+Date: 29/4/2026
+Time: 13:58
+Phone Number: +1142141090
+Message: Smart Parking AlertDear Yousef Hany,Thank you for using Smart Parking!Your plate: KKK-987Best regards,Smart Parking Team
+--------------------
+Date: 29/4/2026
+Time: 13:58
+Phone Number: +2001142141090
+Message: Smart Parking AlertWelcome to Smart Parking! 🅿️🚗 Plate: AAA-1111📍 Spot: S3 (Floor 1)⏰ Entry: 01:58 PMEnjoy your stay!
+--------------------
+Date: 29/4/2026
+Time: 13:59
+Phone Number: +2001142141090
+Message: Smart Parking AlertPayment Successful! ✅Plate: AAA-1111Amount: 5.00 EGP📄 Download Your Official PDF Receipt:http://10.179.190.223:5002/receipt/AAA-1111Thank you for choosing Smart Parking! 🅿️
+--------------------
+Date: 30/4/2026
+Time: 2:2
+Phone Number: +1142141090
+Message: Smart Parking AlertWelcome to Smart Parking! 🅿️🚗 Plate: KKK-987📍 Spot: S1 (Floor 1)⏰ Entry: 02:01 AMEnjoy your stay!
+--------------------
+Date: 30/4/2026
+Time: 2:11
+Phone Number: +2001091526177
+Message: Smart Parking AlertWelcome to Smart Parking! 🅿️🚗 Plate: DDD-555📍 Spot: S1 (Floor 1)⏰ Entry: 02:10 AMEnjoy your stay!
+--------------------
+Date: 30/4/2026
+Time: 2:11
+Phone Number: +010000000
+Message: Smart Parking AlertWelcome to Smart Parking! 🅿️🚗 Plate: KKK-11📍 Spot: S1 (Floor 1)⏰ Entry: 02:11 AMEnjoy your stay!
+--------------------
+Date: 4/5/2026
+Time: 1:52
+Phone Number: +2001091526177
+Message: Smart Parking AlertWelcome to Smart Parking! 🅿️🚗 Plate: DDD-555📍 Spot: S2 (Floor 1)⏰ Entry: 01:52 AMEnjoy your stay!
+--------------------
+Date: 6/5/2026
+Time: 3:1
+Phone Number: +2001142141090
+Message: Smart Parking AlertWelcome to Smart Parking! 🅿️🚗 Plate: AAA-1111📍 Spot: S1 (Floor 1)⏰ Entry: 03:00 AMEnjoy your stay!
+--------------------
+Date: 25/5/2026
+Time: 23:18
+Phone Number: +2001142141090
+Message: Smart Parking AlertDear Yousef Hany,Thank you for using Smart Parking!Your plate: روص: ٥٦١Best regards,Smart Parking Team
+--------------------

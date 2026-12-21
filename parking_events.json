@@ -1,0 +1,1304 @@
+[
+  {
+    "timestamp": "2026-05-04 01:26:29",
+    "action": "Entry",
+    "plate": "\u0645\u0635\u0631 FGYPT",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-04 01:26:29",
+    "action": "Entry",
+    "plate": "\u0645\u0635\u0631 FGYPT",
+    "floor": 1,
+    "slot": 1,
+    "manual": true
+  },
+  {
+    "timestamp": "2026-05-04 01:28:35",
+    "action": "Exit",
+    "plate": "\u0645\u0635\u0631 \u0665\u0667\u0662\u0662 \u0661 ) \u0642",
+    "ip": "172.20.10.3"
+  },
+  {
+    "timestamp": "2026-05-04 01:29:01",
+    "action": "Exit",
+    "plate": "\u0645\u0635\u0631 FGYPT",
+    "floor": 1,
+    "slot": 1
+  },
+  {
+    "timestamp": "2026-05-04 01:38:40",
+    "action": "Entry",
+    "plate": "\u0645\u0645\u0631",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-04 01:38:40",
+    "action": "Entry",
+    "plate": "\u0645\u0645\u0631",
+    "floor": 1,
+    "slot": 1,
+    "manual": true
+  },
+  {
+    "timestamp": "2026-05-04 01:39:01",
+    "action": "Entry",
+    "plate": "0 \u0661 \u0666 \u0661\u0660 \u060c\u0660 454/6",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-04 01:39:01",
+    "action": "Entry",
+    "plate": "0 \u0661 \u0666 \u0661\u0660 \u060c\u0660 454/6",
+    "floor": 1,
+    "slot": 2,
+    "manual": true
+  },
+  {
+    "timestamp": "2026-05-04 01:39:11",
+    "action": "Entry",
+    "plate": "\u06650\u0665",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-04 01:39:11",
+    "action": "Entry",
+    "plate": "\u06650\u0665",
+    "floor": 1,
+    "slot": 3,
+    "manual": true
+  },
+  {
+    "timestamp": "2026-05-04 01:40:06",
+    "action": "Entry",
+    "plate": "\u0647\u0645",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-04 01:40:06",
+    "action": "Entry",
+    "plate": "\u0647\u0645",
+    "floor": 1,
+    "slot": 4,
+    "manual": true
+  },
+  {
+    "timestamp": "2026-05-04 01:40:28",
+    "action": "Entry",
+    "plate": "\u0661\u0661\u0664 \u0646\u0645\u062f",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-04 01:40:28",
+    "action": "Entry",
+    "plate": "\u0661\u0661\u0664 \u0646\u0645\u062f",
+    "floor": 1,
+    "slot": 5,
+    "manual": true
+  },
+  {
+    "timestamp": "2026-05-04 01:40:50",
+    "action": "Entry",
+    "plate": "\u0667\u0667\u0662\u00bb\u0665",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-04 01:40:50",
+    "action": "Entry",
+    "plate": "\u0667\u0667\u0662\u00bb\u0665",
+    "floor": 1,
+    "slot": 6,
+    "manual": true
+  },
+  {
+    "timestamp": "2026-05-04 01:41:13",
+    "action": "Exit",
+    "plate": "\u0645",
+    "ip": "172.20.10.3"
+  },
+  {
+    "timestamp": "2026-05-04 01:41:43",
+    "action": "Exit",
+    "plate": "_ 454/6",
+    "ip": "172.20.10.3"
+  },
+  {
+    "timestamp": "2026-05-04 01:42:09",
+    "action": "Exit",
+    "plate": "\u0645 \u062f",
+    "ip": "172.20.10.3"
+  },
+  {
+    "timestamp": "2026-05-04 01:42:25",
+    "action": "Exit",
+    "plate": "\u0661\u0661\u0661\u0664",
+    "ip": "172.20.10.3"
+  },
+  {
+    "timestamp": "2026-05-04 01:42:36",
+    "action": "Exit",
+    "plate": "0 \u0661 \u0666 \u0661\u0660 \u060c\u0660 454/6",
+    "floor": 1,
+    "slot": 2
+  },
+  {
+    "timestamp": "2026-05-04 01:42:51",
+    "action": "Exit",
+    "plate": "\u0645\u0645\u0631",
+    "floor": 1,
+    "slot": 1
+  },
+  {
+    "timestamp": "2026-05-04 01:42:54",
+    "action": "Exit",
+    "plate": "\u0647\u0645",
+    "floor": 1,
+    "slot": 4
+  },
+  {
+    "timestamp": "2026-05-04 01:42:58",
+    "action": "Exit",
+    "plate": "\u0667\u0667\u0662\u00bb\u0665",
+    "floor": 1,
+    "slot": 6
+  },
+  {
+    "timestamp": "2026-05-04 01:43:01",
+    "action": "Exit",
+    "plate": "\u0661\u0661\u0664 \u0646\u0645\u062f",
+    "floor": 1,
+    "slot": 5
+  },
+  {
+    "timestamp": "2026-05-04 01:43:03",
+    "action": "Exit",
+    "plate": "\u06650\u0665",
+    "floor": 1,
+    "slot": 3
+  },
+  {
+    "timestamp": "2026-05-04 01:43:06",
+    "action": "Entry",
+    "plate": "6000",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-04 01:43:06",
+    "action": "Entry",
+    "plate": "6000",
+    "floor": 1,
+    "slot": 1,
+    "manual": true
+  },
+  {
+    "timestamp": "2026-05-04 01:43:12",
+    "action": "Exit",
+    "plate": "6000",
+    "floor": 1,
+    "slot": 1
+  },
+  {
+    "timestamp": "2026-05-04 01:51:54",
+    "action": "Entry",
+    "plate": "\u0645\u0635\u0631 EGYPT",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-04 01:51:54",
+    "action": "Entry",
+    "plate": "\u0645\u0635\u0631 EGYPT",
+    "floor": 1,
+    "slot": 1,
+    "manual": true
+  },
+  {
+    "timestamp": "2026-05-04 01:52:21",
+    "action": "Entry",
+    "plate": "DDD-555",
+    "floor": 1,
+    "slot": 2,
+    "manual": true
+  },
+  {
+    "timestamp": "2026-05-04 01:57:41",
+    "action": "Entry",
+    "plate": "\u0645\u0635\u0631 EGYPT",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-04 01:58:03",
+    "action": "Entry",
+    "plate": "\u0631 \u0642",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-04 01:58:03",
+    "action": "Entry",
+    "plate": "\u0631 \u0642",
+    "floor": 1,
+    "slot": 1,
+    "manual": true
+  },
+  {
+    "timestamp": "2026-05-04 01:58:32",
+    "action": "Entry",
+    "plate": "\u0661\u0661\u0664",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-04 01:58:32",
+    "action": "Entry",
+    "plate": "\u0661\u0661\u0664",
+    "floor": 1,
+    "slot": 2,
+    "manual": true
+  },
+  {
+    "timestamp": "2026-05-04 01:58:55",
+    "action": "Entry",
+    "plate": "454/6",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-04 01:58:56",
+    "action": "Entry",
+    "plate": "454/6",
+    "floor": 1,
+    "slot": 3,
+    "manual": true
+  },
+  {
+    "timestamp": "2026-05-04 01:59:32",
+    "action": "Exit",
+    "plate": "\u0648 \u0642",
+    "ip": "172.20.10.3"
+  },
+  {
+    "timestamp": "2026-05-04 02:00:03",
+    "action": "Exit",
+    "plate": "EGYPT \u0645\u0635\u0631 \u0661\u0664",
+    "ip": "172.20.10.3"
+  },
+  {
+    "timestamp": "2026-05-04 02:00:25",
+    "action": "Exit",
+    "plate": "454/6",
+    "ip": "172.20.10.3"
+  },
+  {
+    "timestamp": "2026-05-04 02:00:25",
+    "action": "Exit",
+    "plate": "454/6",
+    "floor": 1,
+    "slot": 3
+  },
+  {
+    "timestamp": "2026-05-04 02:00:45",
+    "action": "Exit",
+    "plate": "\u0631 \u0642",
+    "floor": 1,
+    "slot": 1
+  },
+  {
+    "timestamp": "2026-05-04 02:00:49",
+    "action": "Exit",
+    "plate": "\u0661\u0661\u0664",
+    "floor": 1,
+    "slot": 2
+  },
+  {
+    "timestamp": "2026-05-04 02:00:54",
+    "action": "Entry",
+    "plate": "VIP-002",
+    "floor": 1,
+    "slot": 1,
+    "manual": true
+  },
+  {
+    "timestamp": "2026-05-04 02:01:18",
+    "action": "Exit",
+    "plate": "VIP-002",
+    "floor": 1,
+    "slot": 1
+  },
+  {
+    "timestamp": "2026-05-04 02:07:47",
+    "action": "Entry",
+    "plate": "EGYPT",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-04 02:08:13",
+    "action": "Entry",
+    "plate": "\u0631 \u0642",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-04 02:08:29",
+    "action": "Entry",
+    "plate": "\u0645\u0635\u062f \u0623\u0647",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-04 02:08:29",
+    "action": "Entry",
+    "plate": "\u0645\u0635\u062f \u0623\u0647",
+    "floor": 1,
+    "slot": 1,
+    "manual": false
+  },
+  {
+    "timestamp": "2026-05-04 02:08:54",
+    "action": "Entry",
+    "plate": "\u0661\u0661\u0664",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-04 02:09:09",
+    "action": "Entry",
+    "plate": "\u0661\u0661\u0661\u0664",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-04 02:09:09",
+    "action": "Entry",
+    "plate": "\u0661\u0661\u0661\u0664",
+    "floor": 1,
+    "slot": 2,
+    "manual": false
+  },
+  {
+    "timestamp": "2026-05-04 02:09:42",
+    "action": "Entry",
+    "plate": "454/6",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-04 02:09:57",
+    "action": "Entry",
+    "plate": "\u062f\u0627 454/6",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-04 02:09:57",
+    "action": "Entry",
+    "plate": "\u062f\u0627 454/6",
+    "floor": 1,
+    "slot": 3,
+    "manual": false
+  },
+  {
+    "timestamp": "2026-05-04 02:10:33",
+    "action": "Exit",
+    "plate": "EGYPT \u0661\u0661\u0661\u0664 \u0646\u0645 )",
+    "ip": "172.20.10.3"
+  },
+  {
+    "timestamp": "2026-05-04 02:10:49",
+    "action": "Exit",
+    "plate": "\u0661\u0661\u0664 \u0645\u00bb",
+    "ip": "172.20.10.3"
+  },
+  {
+    "timestamp": "2026-05-04 02:11:04",
+    "action": "Exit",
+    "plate": "EGYPT \u0645\u0635\u0631 \u0623\u0647\u0645",
+    "ip": "172.20.10.3"
+  },
+  {
+    "timestamp": "2026-05-04 02:11:24",
+    "action": "Exit",
+    "plate": "454/6",
+    "ip": "172.20.10.3"
+  },
+  {
+    "timestamp": "2026-05-04 02:11:42",
+    "action": "Exit",
+    "plate": "\u0661\u0661\u0661\u0664",
+    "floor": 1,
+    "slot": 2
+  },
+  {
+    "timestamp": "2026-05-04 02:24:57",
+    "action": "Entry",
+    "plate": "\u0631 \u0642",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-04 02:25:14",
+    "action": "Entry",
+    "plate": "EGYPT",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-04 02:25:31",
+    "action": "Entry",
+    "plate": "\u0647\u0645",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-04 02:25:48",
+    "action": "Entry",
+    "plate": "\u0661\u0661\u0661\u0664",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-04 02:25:48",
+    "action": "Entry",
+    "plate": "\u0661\u0661\u0661\u0664",
+    "floor": 1,
+    "slot": 1,
+    "manual": false
+  },
+  {
+    "timestamp": "2026-05-04 02:26:16",
+    "action": "Entry",
+    "plate": "454/6",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-04 02:26:32",
+    "action": "Entry",
+    "plate": "454/6",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-04 02:27:42",
+    "action": "Exit",
+    "plate": "EGYPT \u0645\u0635\u0631 \u0661\u0661\u0661\u0664 \u0646\u0645 \u0631",
+    "ip": "172.20.10.3"
+  },
+  {
+    "timestamp": "2026-05-04 02:27:58",
+    "action": "Exit",
+    "plate": "EGLPT \u0661\u0661\u0664",
+    "ip": "172.20.10.3"
+  },
+  {
+    "timestamp": "2026-05-04 02:28:08",
+    "action": "Entry",
+    "plate": "4000=",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-04 02:28:08",
+    "action": "Entry",
+    "plate": "4000=",
+    "floor": 1,
+    "slot": 2,
+    "manual": false
+  },
+  {
+    "timestamp": "2026-05-04 02:28:15",
+    "action": "Exit",
+    "plate": "\u0661\u0661\u0661\u0664 \u0646\u0645 \u062f",
+    "ip": "172.20.10.3"
+  },
+  {
+    "timestamp": "2026-05-04 02:28:47",
+    "action": "Exit",
+    "plate": "EGYPT \u0623\u0647\u0645",
+    "ip": "172.20.10.3"
+  },
+  {
+    "timestamp": "2026-05-04 02:29:03",
+    "action": "Exit",
+    "plate": "EGYPT \u0647\u0645",
+    "ip": "172.20.10.3"
+  },
+  {
+    "timestamp": "2026-05-04 02:29:12",
+    "action": "Exit",
+    "plate": "\u0661\u0661\u0661\u0664",
+    "floor": 1,
+    "slot": 1
+  },
+  {
+    "timestamp": "2026-05-06 03:00:50",
+    "action": "Entry",
+    "plate": "AAA-1111",
+    "floor": 1,
+    "slot": 1,
+    "manual": true
+  },
+  {
+    "timestamp": "2026-05-06 03:05:19",
+    "action": "Entry",
+    "plate": "LYP \u0645\u0639\u0631",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-06 03:05:19",
+    "action": "Entry",
+    "plate": "LYP \u0645\u0639\u0631",
+    "floor": 1,
+    "slot": 1,
+    "manual": false
+  },
+  {
+    "timestamp": "2026-05-06 03:06:31",
+    "action": "Entry",
+    "plate": "\u0642\u0645",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-06 03:06:31",
+    "action": "Entry",
+    "plate": "\u0642\u0645",
+    "floor": 1,
+    "slot": 1,
+    "manual": false
+  },
+  {
+    "timestamp": "2026-05-06 03:06:47",
+    "action": "Entry",
+    "plate": "\u0647\u0645",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-06 03:07:02",
+    "action": "Entry",
+    "plate": "\u0664\u0662P1 \u0647\u0645",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-06 03:07:02",
+    "action": "Entry",
+    "plate": "\u0664\u0662P1 \u0647\u0645",
+    "floor": 1,
+    "slot": 2,
+    "manual": false
+  },
+  {
+    "timestamp": "2026-05-06 03:07:22",
+    "action": "Entry",
+    "plate": "\u0661\u0661\u0661\u0664",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-06 03:07:22",
+    "action": "Entry",
+    "plate": "\u0661\u0661\u0661\u0664",
+    "floor": 1,
+    "slot": 3,
+    "manual": false
+  },
+  {
+    "timestamp": "2026-05-06 03:07:47",
+    "action": "Entry",
+    "plate": "QQR-456",
+    "floor": 1,
+    "slot": 5,
+    "manual": true
+  },
+  {
+    "timestamp": "2026-05-06 03:08:49",
+    "action": "Exit",
+    "plate": "\u0642 \u0645",
+    "ip": "172.20.10.3"
+  },
+  {
+    "timestamp": "2026-05-06 03:09:10",
+    "action": "Exit",
+    "plate": "ELYPT \u0623\u0647\u0645",
+    "ip": "172.20.10.3"
+  },
+  {
+    "timestamp": "2026-05-06 03:09:35",
+    "action": "Exit",
+    "plate": "\u0661\u0664",
+    "ip": "172.20.10.3"
+  },
+  {
+    "timestamp": "2026-05-06 03:14:04",
+    "action": "Entry",
+    "plate": "\u0646\u0645\u062f \u0661\u0661\u0661\u0664",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-06 03:14:04",
+    "action": "Entry",
+    "plate": "\u0646\u0645\u062f \u0661\u0661\u0661\u0664",
+    "floor": 1,
+    "slot": 1,
+    "manual": false
+  },
+  {
+    "timestamp": "2026-05-06 03:14:25",
+    "action": "Entry",
+    "plate": "\u0661\u0661\u0661\u0664",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-06 03:14:40",
+    "action": "Entry",
+    "plate": "EGYPT \u0645\u0635\u0631 \u0623\u0647",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-06 03:14:40",
+    "action": "Entry",
+    "plate": "EGYPT \u0645\u0635\u0631 \u0623\u0647",
+    "floor": 1,
+    "slot": 2,
+    "manual": false
+  },
+  {
+    "timestamp": "2026-05-06 03:15:01",
+    "action": "Exit",
+    "plate": "EGYPT \u0645\u0635\u0631 \u0623\u0647",
+    "floor": 1,
+    "slot": 2
+  },
+  {
+    "timestamp": "2026-05-06 03:15:06",
+    "action": "Exit",
+    "plate": "\u0646\u0645\u062f \u0661\u0661\u0661\u0664",
+    "floor": 1,
+    "slot": 1
+  },
+  {
+    "timestamp": "2026-05-06 03:15:21",
+    "action": "Entry",
+    "plate": "\u0623\u0647\u0645",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-06 03:15:21",
+    "action": "Entry",
+    "plate": "\u0623\u0647\u0645",
+    "floor": 1,
+    "slot": 1,
+    "manual": false
+  },
+  {
+    "timestamp": "2026-05-06 03:15:45",
+    "action": "Exit",
+    "plate": "\u0623\u0647\u0645",
+    "floor": 1,
+    "slot": 1
+  },
+  {
+    "timestamp": "2026-05-06 03:23:38",
+    "action": "Exit",
+    "plate": "\u0623\u0647\u0645",
+    "floor": 1,
+    "slot": 1
+  },
+  {
+    "timestamp": "2026-05-06 03:23:41",
+    "action": "Exit",
+    "plate": "QQR-456",
+    "floor": 1,
+    "slot": 5
+  },
+  {
+    "timestamp": "2026-05-06 03:23:46",
+    "action": "Exit",
+    "plate": "\u0623\u0647\u0645",
+    "floor": 1,
+    "slot": 1
+  },
+  {
+    "timestamp": "2026-05-06 03:23:49",
+    "action": "Exit",
+    "plate": "EGYPT \u0645\u0635\u0631 \u0623\u0647",
+    "floor": 1,
+    "slot": 2
+  },
+  {
+    "timestamp": "2026-05-06 03:23:56",
+    "action": "Exit",
+    "plate": "\u0623\u0647\u0645",
+    "floor": 1,
+    "slot": 1
+  },
+  {
+    "timestamp": "2026-05-06 03:24:02",
+    "action": "Exit",
+    "plate": "QQR-456",
+    "floor": 1,
+    "slot": 5
+  },
+  {
+    "timestamp": "2026-05-06 03:24:05",
+    "action": "Exit",
+    "plate": "\u0661\u0661\u0661\u0664",
+    "floor": 1,
+    "slot": 3
+  },
+  {
+    "timestamp": "2026-05-06 03:24:14",
+    "action": "Exit",
+    "plate": "\u0623\u0647\u0645",
+    "floor": 1,
+    "slot": 1
+  },
+  {
+    "timestamp": "2026-05-06 03:24:17",
+    "action": "Exit",
+    "plate": "\u0667\u0667\u0662\u00bb\u0665",
+    "floor": 1,
+    "slot": 6
+  },
+  {
+    "timestamp": "2026-05-06 03:24:20",
+    "action": "Exit",
+    "plate": "\u0623\u0647\u0645",
+    "floor": 1,
+    "slot": 1
+  },
+  {
+    "timestamp": "2026-05-06 03:24:24",
+    "action": "Exit",
+    "plate": "\u0647\u0645",
+    "floor": 1,
+    "slot": 4
+  },
+  {
+    "timestamp": "2026-05-06 03:24:45",
+    "action": "Entry",
+    "plate": "EGYPT \u0645\u0635\u0631 \u0631 \u0642",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-06 03:24:52",
+    "action": "Exit",
+    "plate": "\u0647\u0645",
+    "floor": 1,
+    "slot": 4
+  },
+  {
+    "timestamp": "2026-05-06 03:24:59",
+    "action": "Exit",
+    "plate": "QQR-456",
+    "floor": 1,
+    "slot": 5
+  },
+  {
+    "timestamp": "2026-05-06 03:25:02",
+    "action": "Exit",
+    "plate": "\u0623\u0647\u0645",
+    "floor": 1,
+    "slot": 1
+  },
+  {
+    "timestamp": "2026-05-06 03:25:05",
+    "action": "Exit",
+    "plate": "QQR-456",
+    "floor": 1,
+    "slot": 5
+  },
+  {
+    "timestamp": "2026-05-06 03:25:08",
+    "action": "Exit",
+    "plate": "\u0647\u0645",
+    "floor": 1,
+    "slot": 4
+  },
+  {
+    "timestamp": "2026-05-06 03:25:12",
+    "action": "Exit",
+    "plate": "\u0661\u0661\u0661\u0664",
+    "floor": 1,
+    "slot": 3
+  },
+  {
+    "timestamp": "2026-05-06 03:25:15",
+    "action": "Exit",
+    "plate": "QQR-456",
+    "floor": 1,
+    "slot": 5
+  },
+  {
+    "timestamp": "2026-05-06 03:31:15",
+    "action": "Entry",
+    "plate": "GYPT \u0645\u0635\u0631 \u0631\u0642 \u0645",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-06 03:31:15",
+    "action": "Entry",
+    "plate": "GYPT \u0645\u0635\u0631 \u0631\u0642 \u0645",
+    "floor": 1,
+    "slot": 1,
+    "manual": false
+  },
+  {
+    "timestamp": "2026-05-06 03:31:35",
+    "action": "Entry",
+    "plate": "\u0623\u0647\u0645",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-06 03:31:35",
+    "action": "Entry",
+    "plate": "\u0623\u0647\u0645",
+    "floor": 1,
+    "slot": 2,
+    "manual": false
+  },
+  {
+    "timestamp": "2026-05-06 03:33:35",
+    "action": "Exit",
+    "plate": "\u0647\u0645",
+    "ip": "172.20.10.3"
+  },
+  {
+    "timestamp": "2026-05-06 03:34:16",
+    "action": "Entry",
+    "plate": "\u0661\u0661\u0661\u0664",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-06 03:34:16",
+    "action": "Entry",
+    "plate": "\u0661\u0661\u0661\u0664",
+    "floor": 1,
+    "slot": 3,
+    "manual": false
+  },
+  {
+    "timestamp": "2026-05-06 03:34:36",
+    "action": "Exit",
+    "plate": "\u0661\u0661\u0661\u0664",
+    "ip": "172.20.10.3"
+  },
+  {
+    "timestamp": "2026-05-12 11:16:45",
+    "action": "Exit",
+    "plate": "\u0623\u0647\u0645",
+    "floor": 1,
+    "slot": 2
+  },
+  {
+    "timestamp": "2026-05-12 11:16:52",
+    "action": "Exit",
+    "plate": "GYPT \u0645\u0635\u0631 \u0631\u0642 \u0645",
+    "floor": 1,
+    "slot": 1
+  },
+  {
+    "timestamp": "2026-05-12 11:17:00",
+    "action": "Exit",
+    "plate": "\u0623\u0647\u0645",
+    "floor": 1,
+    "slot": 2
+  },
+  {
+    "timestamp": "2026-05-12 11:17:08",
+    "action": "Entry",
+    "plate": "VIP-001",
+    "floor": 1,
+    "slot": 1,
+    "manual": true
+  },
+  {
+    "timestamp": "2026-05-12 11:17:12",
+    "action": "Exit",
+    "plate": "VIP-001",
+    "floor": 1,
+    "slot": 1
+  },
+  {
+    "timestamp": "2026-05-12 11:17:27",
+    "action": "Entry",
+    "plate": "VIP-002",
+    "floor": 1,
+    "slot": 1,
+    "manual": true
+  },
+  {
+    "timestamp": "2026-05-12 11:17:40",
+    "action": "Entry",
+    "plate": "GGG-888",
+    "floor": 1,
+    "slot": 2,
+    "manual": true
+  },
+  {
+    "timestamp": "2026-05-12 11:18:49",
+    "action": "Exit",
+    "plate": "GGG-888",
+    "floor": 1,
+    "slot": 2
+  },
+  {
+    "timestamp": "2026-05-12 11:19:35",
+    "action": "Exit",
+    "plate": "KKK-987",
+    "floor": 1,
+    "slot": 4
+  },
+  {
+    "timestamp": "2026-05-23 22:34:42",
+    "action": "Entry",
+    "plate": "KKK-987",
+    "floor": 1,
+    "slot": 1,
+    "manual": true
+  },
+  {
+    "timestamp": "2026-05-23 22:34:55",
+    "action": "Exit",
+    "plate": "KKK-987",
+    "floor": 1,
+    "slot": 1
+  },
+  {
+    "timestamp": "2026-05-25 23:00:27",
+    "action": "Exit",
+    "plate": "KKK-987",
+    "floor": 1,
+    "slot": 1
+  },
+  {
+    "timestamp": "2026-05-25 23:00:41",
+    "action": "Exit",
+    "plate": "KKK-987",
+    "floor": 1,
+    "slot": 1
+  },
+  {
+    "timestamp": "2026-05-25 23:05:37",
+    "action": "Entry",
+    "plate": "\u061f\u061f",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-25 23:05:37",
+    "action": "Entry",
+    "plate": "\u061f\u061f",
+    "floor": 1,
+    "slot": 1,
+    "manual": false
+  },
+  {
+    "timestamp": "2026-05-25 23:05:47",
+    "action": "Entry",
+    "plate": "\u061f\u061f",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-25 23:05:59",
+    "action": "Exit",
+    "plate": "\u061f\u061f",
+    "floor": 1,
+    "slot": 1
+  },
+  {
+    "timestamp": "2026-05-25 23:06:48",
+    "action": "Entry",
+    "plate": "\u0665\u0667\u0662\u061f",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-25 23:06:48",
+    "action": "Entry",
+    "plate": "\u0665\u0667\u0662\u061f",
+    "floor": 1,
+    "slot": 1,
+    "manual": false
+  },
+  {
+    "timestamp": "2026-05-25 23:06:57",
+    "action": "Exit",
+    "plate": "\u0665\u0667\u0662\u061f",
+    "floor": 1,
+    "slot": 1
+  },
+  {
+    "timestamp": "2026-05-25 23:07:15",
+    "action": "Entry",
+    "plate": "EGYPT",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-25 23:07:15",
+    "action": "Entry",
+    "plate": "EGYPT",
+    "floor": 1,
+    "slot": 2,
+    "manual": false
+  },
+  {
+    "timestamp": "2026-05-25 23:07:36",
+    "action": "Entry",
+    "plate": "\u0631\u0642",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-25 23:07:36",
+    "action": "Entry",
+    "plate": "\u0631\u0642",
+    "floor": 1,
+    "slot": 3,
+    "manual": false
+  },
+  {
+    "timestamp": "2026-05-25 23:08:07",
+    "action": "Entry",
+    "plate": "\u0668\u0665\u0667\u0668",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-25 23:08:07",
+    "action": "Entry",
+    "plate": "\u0668\u0665\u0667\u0668",
+    "floor": 1,
+    "slot": 1,
+    "manual": false
+  },
+  {
+    "timestamp": "2026-05-25 23:08:30",
+    "action": "Entry",
+    "plate": "\u0665\u0667\u0665",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-25 23:08:30",
+    "action": "Entry",
+    "plate": "\u0665\u0667\u0665",
+    "floor": 1,
+    "slot": 1,
+    "manual": false
+  },
+  {
+    "timestamp": "2026-05-25 23:09:52",
+    "action": "Entry",
+    "plate": "\u0645\u0635\u0631 \u062f\u0648\u0635: \u0665\u0666\u0661",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-25 23:09:52",
+    "action": "Entry",
+    "plate": "\u0645\u0635\u0631 \u062f\u0648\u0635: \u0665\u0666\u0661",
+    "floor": 1,
+    "slot": 2,
+    "manual": false
+  },
+  {
+    "timestamp": "2026-05-25 23:10:02",
+    "action": "Entry",
+    "plate": "\u0665\u0665\u0667",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-25 23:10:02",
+    "action": "Entry",
+    "plate": "\u0665\u0665\u0667",
+    "floor": 1,
+    "slot": 3,
+    "manual": false
+  },
+  {
+    "timestamp": "2026-05-25 23:10:18",
+    "action": "Entry",
+    "plate": "EGYPT",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-25 23:10:18",
+    "action": "Entry",
+    "plate": "EGYPT",
+    "floor": 1,
+    "slot": 4,
+    "manual": false
+  },
+  {
+    "timestamp": "2026-05-25 23:10:34",
+    "action": "Entry",
+    "plate": "\u0631\u0648\u0635: \u0665\u0666\u0661",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-25 23:10:34",
+    "action": "Entry",
+    "plate": "\u0631\u0648\u0635: \u0665\u0666\u0661",
+    "floor": 1,
+    "slot": 5,
+    "manual": false
+  },
+  {
+    "timestamp": "2026-05-25 23:12:05",
+    "action": "Entry",
+    "plate": "\u0665\u0667A\u061f",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-25 23:12:05",
+    "action": "Entry",
+    "plate": "\u0665\u0667A\u061f",
+    "floor": 1,
+    "slot": 1,
+    "manual": false
+  },
+  {
+    "timestamp": "2026-05-25 23:16:53",
+    "action": "Entry",
+    "plate": "\u0631\u0648\u0635: \u0665\u0666\u0661",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-25 23:16:53",
+    "action": "Entry",
+    "plate": "\u0631\u0648\u0635: \u0665\u0666\u0661",
+    "floor": 1,
+    "slot": 1,
+    "manual": false
+  },
+  {
+    "timestamp": "2026-05-25 23:37:35",
+    "action": "Entry",
+    "plate": "HHH-999",
+    "floor": 1,
+    "slot": 1,
+    "manual": true
+  },
+  {
+    "timestamp": "2026-05-25 23:38:13",
+    "action": "Exit",
+    "plate": "HHH-999",
+    "floor": 1,
+    "slot": 1
+  },
+  {
+    "timestamp": "2026-05-25 23:38:38",
+    "action": "Entry",
+    "plate": "\u0645\u0645\u0631\u0631\u0648\u0635 \u0665\u0666\u0661",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-25 23:38:38",
+    "action": "Entry",
+    "plate": "\u0645\u0645\u0631\u0631\u0648\u0635 \u0665\u0666\u0661",
+    "floor": 1,
+    "slot": 1,
+    "manual": false
+  },
+  {
+    "timestamp": "2026-05-25 23:38:59",
+    "action": "Entry",
+    "plate": "ECYPT \u0665\u0666\u0661",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-25 23:38:59",
+    "action": "Entry",
+    "plate": "ECYPT \u0665\u0666\u0661",
+    "floor": 1,
+    "slot": 2,
+    "manual": false
+  },
+  {
+    "timestamp": "2026-05-25 23:40:24",
+    "action": "Exit",
+    "plate": "P\u0645\u0645\u0631 \u0664\u0665\u0662\u0666\u0665\u0666\u0661",
+    "ip": "172.20.10.3"
+  },
+  {
+    "timestamp": "2026-05-25 23:40:30",
+    "action": "Exit",
+    "plate": "\u062f\u0648\u0635 \u0665\u0666\u0661",
+    "ip": "172.20.10.3"
+  },
+  {
+    "timestamp": "2026-05-25 23:41:34",
+    "action": "Exit",
+    "plate": "\u0645\u0645\u0631\u0635 \u0666\u06619",
+    "ip": "172.20.10.3"
+  },
+  {
+    "timestamp": "2026-05-25 23:41:59",
+    "action": "Exit",
+    "plate": "\u0648\u0635 \u0665\u0666\u0661",
+    "ip": "172.20.10.3"
+  },
+  {
+    "timestamp": "2026-05-25 23:43:23",
+    "action": "Exit",
+    "plate": "ECYPT \u0665\u0666\u0661",
+    "floor": 1,
+    "slot": 2
+  },
+  {
+    "timestamp": "2026-05-25 23:44:06",
+    "action": "Entry",
+    "plate": "GYPT \u0664",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-25 23:44:06",
+    "action": "Entry",
+    "plate": "GYPT \u0664",
+    "floor": 1,
+    "slot": 1,
+    "manual": false
+  },
+  {
+    "timestamp": "2026-05-25 23:44:22",
+    "action": "Entry",
+    "plate": "GYPT \u0664\u0665\u0666\u0661",
+    "ip": "172.20.10.2"
+  },
+  {
+    "timestamp": "2026-05-25 23:44:22",
+    "action": "Entry",
+    "plate": "GYPT \u0664\u0665\u0666\u0661",
+    "floor": 1,
+    "slot": 2,
+    "manual": false
+  },
+  {
+    "timestamp": "2026-05-26 02:36:45",
+    "action": "Entry",
+    "plate": "FFF-777",
+    "floor": 1,
+    "slot": 1,
+    "manual": true
+  },
+  {
+    "timestamp": "2026-05-26 02:36:49",
+    "action": "Exit",
+    "plate": "FFF-777",
+    "floor": 1,
+    "slot": 1
+  },
+  {
+    "timestamp": "2026-06-11 17:56:04",
+    "action": "Entry",
+    "plate": "ABC-123",
+    "floor": 1,
+    "slot": 1,
+    "manual": true
+  },
+  {
+    "timestamp": "2026-06-14 16:36:12",
+    "action": "Entry",
+    "plate": "XYZ-789",
+    "floor": 1,
+    "slot": 1,
+    "manual": true
+  },
+  {
+    "timestamp": "2026-06-14 16:36:57",
+    "action": "Exit",
+    "plate": "XYZ-789",
+    "floor": 1,
+    "slot": 2
+  },
+  {
+    "timestamp": "2026-06-14 16:37:12",
+    "action": "Exit",
+    "plate": "XYZ-789",
+    "floor": 1,
+    "slot": 1
+  },
+  {
+    "timestamp": "2026-06-14 16:52:55",
+    "action": "Exit",
+    "plate": "444-\u0631 \u0628 \u0631",
+    "floor": 1,
+    "slot": 1
+  }
+]

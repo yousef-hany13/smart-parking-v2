@@ -1,0 +1,45 @@
+# Smart Parking System — Python Requirements
+# ==========================================
+# Install all at once:
+#   pip install -r requirements.txt
+
+# GUI
+customtkinter
+
+# PDF & Excel Reports
+reportlab
+openpyxl
+
+# IoT / Hardware
+pyserial
+paho-mqtt
+
+# Machine Learning & OCR
+scikit-learn
+numpy
+easyocr
+torch
+torchvision
+
+# Web API (Flask)
+flask
+flask-socketio
+flask-jwt-extended
+flask-limiter
+flask-cors
+
+# Networking & Requests
+requests
+
+# Notifications
+twilio
+
+# Scheduling
+apscheduler
+
+# QR Code
+qrcode[pil]
+Pillow
+
+# Payment (if needed)
+# paymob  # Uncomment if using Paymob gateway
