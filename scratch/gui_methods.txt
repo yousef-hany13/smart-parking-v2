@@ -1,0 +1,111 @@
+Line 942: def do_enter(self, plate=None, manual=True):
+  937: 
+  938:     # ══════════════════════════════════════════════════════════════════════════
+  939:     #   PUBLIC ACTIONS  (called by tab modules)
+  940:     # ══════════════════════════════════════════════════════════════════════════
+  941: 
+  942:     def do_enter(self, plate=None, manual=True):
+  943:         """إدخال سيارة — لو plate=None يأخذ من plate_var أو يختار عشوائي."""
+  944:         import json
+  945:         import os
+  946:         log_file = "parking_events.json"
+  947: 
+  948:         if not plate:
+  949:             plate = getattr(self, "plate_var", tk.StringVar()).get().strip().upper()
+  950:         if not plate:
+  951:             plate = random.choice(SAMPLE_PLATES)
+  952:         if hasattr(self, "plate_var"):
+  953:             self.plate_var.set("")
+  954: 
+  955:         # 🛡️ VALIDATION: Reject noise/garbage
+  956:         plate = plate.strip().upper()
+  957:         if len(plate) < 2:
+  958:             self._log(f"LPR Noise Filtered: '{plate}' is too short", "INFO")
+  959:             return
+  960: 
+  961:         # 🔒 QR / Booking Gate Check
+  962:         if self.require_qr and plate not in VIP_PLATES:
+  963:             if not self.db.has_confirmed_booking(plate):
+  964:                 msg = (
+  965:                     f"Entry DENIED for {plate}!\n\n"
+  966:                     "This facility requires a confirmed booking or QR ticket.\n"
+  967:                     "Please scan your QR ticket or make a reservation first."
+  968:                 )
+  969:                 self._log(f"🔒 GATE DENIED: {plate} — no confirmed booking", "ERR")
+  970:                 self.voice.speak(f"Entry denied for plate {plate}")
+  971:                 self.root.after(0, lambda: messagebox.showwarning("🔒 Entry Denied", msg))
+--------------------------------------------------
+Line 1073: def do_exit(self, plate=None, skip_ui=False):
+  1068:                 except: pass
+  1069:             threading.Thread(target=_trigger_gates, daemon=True).start()
+  1070: 
+  1071:         self.root.after(0, self._refresh)
+  1072: 
+  1073:     def do_exit(self, plate=None, skip_ui=False):
+  1074:         """إخراج سيارة + billing."""
+  1075:         import json
+  1076:         import os
+  1077:         log_file = "parking_events.json"
+  1078:         if not plate:
+  1079:             plate = getattr(self, "plate_var", tk.StringVar()).get().strip().upper() or None
+  1080:         if hasattr(self, "plate_var"):
+  1081:             self.plate_var.set("")
+  1082: 
+  1083:         ok, floor, slot, msg = building_exit(self.building, plate)
+  1084:         self._log(msg, "OK" if ok else "ERR")
+  1085:         if ok:
+  1086:             # building_exit يرجع الـ plate الفعلي من الـ slot لو plate كان None
+  1087:             # نجيبه مباشرة من الـ session في DB عبر get_open_session أو من الـ msg
+  1088:             exited_plate = plate
+  1089:             if not exited_plate:
+  1090:                 # Search for any open session for this slot in DB
+  1091:                 open_sess = self.db.get_open_session_by_slot(floor, slot)
+  1092:                 if open_sess:
+  1093:                     exited_plate = open_sess["plate"]
+  1094: 
+  1095:             # --- FUZZY MATCHING (NEW) ---
+  1096:             # If the plate doesn't have a direct session, look for the most similar one inside
+  1097:             if exited_plate and not self.db.get_open_session(exited_plate):
+  1098:                 import difflib
+  1099:                 all_open = [s["plate"] for s in self.db.get_all_open_sessions()]
+  1100:                 matches = difflib.get_close_matches(exited_plate, all_open, n=1, cutoff=0.7)
+  1101:                 if matches:
+  1102:                     old_p = exited_plate
+--------------------------------------------------
+Line 1459: def update_lpr_activity(self, msg="Frame Received"):
+  1454: 
+  1455:     # ══════════════════════════════════════════════════════════════════════════
+  1456:     #   HELPERS
+  1457:     # ══════════════════════════════════════════════════════════════════════════
+  1458: 
+  1459:     def update_lpr_activity(self, msg="Frame Received"):
+  1460:         """Update the LPR status indicator and blink the LED."""
+  1461:         t = datetime.now().strftime("%H:%M:%S")
+  1462:         self.lpr_server_lbl.configure(text=f"LPR: {msg} ({t})", fg=C["success"])
+  1463:         self.lpr_led.itemconfig(self.lpr_led_circle, fill=C["info"])
+  1464:         # Return to normal color after 500ms
+  1465:         self.root.after(500, lambda: self.lpr_led.itemconfig(self.lpr_led_circle, fill=C["success"]))
+  1466:         self.root.after(3000, lambda: self.lpr_server_lbl.configure(fg=C["text2"]))
+  1467: 
+  1468:     def _log(self, msg, kind="INFO"):
+  1469:         if not hasattr(self, "log_text"):
+  1470:             return
+  1471:         t = datetime.now().strftime("%H:%M:%S")
+  1472:         self.log_text.configure(state="normal")
+  1473:         self.log_text.insert("end", f"{t}  ", "TIME")
+  1474:         self.log_text.insert("end", f"[{kind}]  ", kind)
+  1475:         self.log_text.insert("end", f"{msg}\n")
+  1476:         self.log_text.see("end")
+  1477: 
+  1478:     def _update_stats_cache(self):
+  1479:         """Update revenue and rating in the background to avoid UI hangs."""
+  1480:         def _task():
+  1481:             rev = self.db.get_total_revenue()
+  1482:             rat = self.db.get_avg_rating()
+  1483:             self.root.after(0, self._finalize_stats_update, rev, rat)
+  1484: 
+  1485:         threading.Thread(target=_task, daemon=True).start()
+  1486: 
+  1487:     def _finalize_stats_update(self, revenue, rating):
+  1488:         self._cached_revenue = revenue
+--------------------------------------------------

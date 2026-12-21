@@ -1,0 +1,60 @@
+Line 44: from services.lpr_service import LPRScanner             # ← NEW
+  42: from report_scheduler import ReportScheduler            # ← NEW
+  43: from api_server import notify_occupancy_update         # ← NEW
+  44: from services.lpr_service import LPRScanner             # ← NEW
+  45: 
+  46: from gui.tabs.parking_tab   import build_tab as build_parking
+  47: from gui.tabs.heatmap_tab   import build_tab as build_heatmap
+  48: from gui.tabs.dashboard_tab import build_tab as build_dashboard
+  49: from gui.tabs.billing_tab   import build_tab as build_billing
+  50: from gui.tabs.pricing_tab   import build_tab as build_pricing   # ← NEW
+  51: from gui.tabs.booking_tab   import build_tab as build_booking
+--------------------------------------------------
+Line 114: self.lpr            = LPRScanner()
+  112:         self.weather        = WeatherService()
+  113:         self.email          = EmailService()
+  114:         self.lpr            = LPRScanner()
+  115:         self.require_qr     = REQUIRE_QR_ENTRY
+  116: 
+  117:         # ── ALPR Camera Integration ──
+  118:         from services.alpr_service import ALPRService
+  119:         from config import CAMERA_ENTRY_URL, CAMERA_EXIT_URL
+  120:         self.alpr_entry = ALPRService(CAMERA_ENTRY_URL)
+  121:         self.alpr_exit  = ALPRService(CAMERA_EXIT_URL)
+--------------------------------------------------
+Line 118: from services.alpr_service import ALPRService
+  116: 
+  117:         # ── ALPR Camera Integration ──
+  118:         from services.alpr_service import ALPRService
+  119:         from config import CAMERA_ENTRY_URL, CAMERA_EXIT_URL
+  120:         self.alpr_entry = ALPRService(CAMERA_ENTRY_URL)
+  121:         self.alpr_exit  = ALPRService(CAMERA_EXIT_URL)
+  122: 
+  123:         # Start Auto-Scanning in background (only if URLs are set)
+  124:         if CAMERA_ENTRY_URL is not None:
+  125:             self.alpr_entry.start_auto_scan(lambda p: self.root.after(0, lambda: self.do_enter(p)))
+--------------------------------------------------
+Line 120: self.alpr_entry = ALPRService(CAMERA_ENTRY_URL)
+  118:         from services.alpr_service import ALPRService
+  119:         from config import CAMERA_ENTRY_URL, CAMERA_EXIT_URL
+  120:         self.alpr_entry = ALPRService(CAMERA_ENTRY_URL)
+  121:         self.alpr_exit  = ALPRService(CAMERA_EXIT_URL)
+  122: 
+  123:         # Start Auto-Scanning in background (only if URLs are set)
+  124:         if CAMERA_ENTRY_URL is not None:
+  125:             self.alpr_entry.start_auto_scan(lambda p: self.root.after(0, lambda: self.do_enter(p)))
+  126:         if CAMERA_EXIT_URL is not None:
+  127:             self.alpr_exit.start_auto_scan(lambda p: self.root.after(0, lambda: self.do_exit(p)))
+--------------------------------------------------
+Line 121: self.alpr_exit  = ALPRService(CAMERA_EXIT_URL)
+  119:         from config import CAMERA_ENTRY_URL, CAMERA_EXIT_URL
+  120:         self.alpr_entry = ALPRService(CAMERA_ENTRY_URL)
+  121:         self.alpr_exit  = ALPRService(CAMERA_EXIT_URL)
+  122: 
+  123:         # Start Auto-Scanning in background (only if URLs are set)
+  124:         if CAMERA_ENTRY_URL is not None:
+  125:             self.alpr_entry.start_auto_scan(lambda p: self.root.after(0, lambda: self.do_enter(p)))
+  126:         if CAMERA_EXIT_URL is not None:
+  127:             self.alpr_exit.start_auto_scan(lambda p: self.root.after(0, lambda: self.do_exit(p)))
+  128: 
+--------------------------------------------------

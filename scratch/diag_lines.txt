@@ -1,0 +1,170 @@
+581:             if fr: # Safety check
+582:                 fr.pack_forget()
+583:         if self.tab_frames.get(name):
+584:             self.tab_frames[name].pack(fill="both", expand=True)
+585:         self.current_tab = name
+586: 
+587:         for n, b in self.tab_btns.items():
+588:             if n == name:
+589:                 b.configure(bg=C["info"], fg="white")
+590:             else:
+591:                 b.configure(bg=C["bg2"], fg=C["text2"])
+592: 
+593:         # per-tab refresh calls
+594:         if   name == "heatmap"   and self._heatmap_draw_fn:
+595:             self.root.after(50, self._heatmap_draw_fn)
+596:         elif name == "dashboard" and self._dashboard_draw_fn:
+597:             self.root.after(50, self._dashboard_draw_fn)
+598:         elif name == "history"   and self._history_refresh_fn:
+599:             self.root.after(50, self._history_refresh_fn)
+600:         elif name == "booking"   and self._bookings_refresh_fn:
+601:             self._bookings_refresh_fn()
+602:         elif name == "predict"   and self._predict_fn:
+603:             self.root.after(50, self._predict_fn)
+604:         elif name == "billing"   and self._billing_summary_fn:
+605:             self._billing_summary_fn()
+606:         elif name == "pricing"   and self._pricing_refresh_fn:   # ← NEW
+607:             self.root.after(50, self._pricing_refresh_fn)
+608:         elif name == "reports"   and self._reports_refresh_fn:
+609:                   elif event_type == "mqtt_status":
+610:             if data.get("connected"):
+611:                 self._log(f"MQTT connected: {data['broker']}", "OK")
+612:                 self.conn_mqtt_lbl.configure(
+613:                     text=f"MQTT: {data['broker']}", fg=C["success"])
+614:             else:
+615:                 self.conn_mqtt_lbl.configure(
+616:                     text="MQTT: disconnected", fg=C["danger"])
+617: 
+618:         elif event_type == "sensor":
+619:             slot  = data.get("slot")
+620:             state = data.get("state", "").upper()
+621:             if slot in self.sensor_status_display:
+622:                 self.sensor_status_display[slot] = state
+623:                 self._log(f"[SENSOR] Spot {slot} status: {state}", "INFO")
+624: 
+625: 
+626:     # ══════════════════════════════════════════════════════════════════════════
+627:     #   BILLING — with Dynamic Pricing Engine
+628:     # ══════════════════════════════════════════════════════════════════════════
+629: 
+630:     def _process_exit_billing(self, plate, skip_ui=False):
+631:                     text=f"Serial: {data['port']}", fg=C["success"])
+632:             else:
+633:                 self._log(f"Serial error: {data.get('error','?')}", "ERR")
+634:                 self.conn_serial_lbl.configure(
+635:                     text="Serial: disconnected", fg=C["danger"])
+636: 
+637:         elif event_type == "mqtt_status":
+638:             if data.get("connected"):
+639:                 self._log(f"MQTT connected: {data['broker']}", "OK")
+640:                 self.conn_mqtt_lbl.configure(
+641:                     text=f"MQTT: {data['broker']}", fg=C["success"])
+642:             else:
+643:                 self.conn_mqtt_lbl.configure(
+644:                     text="MQTT: disconnected", fg=C["danger"])
+645: 
+646:         elif event_type == "sensor":
+647:             floor = data.get("floor")
+648:             slot  = data.get("slot")
+649:             state = data.get("state", "").upper()
+650:             plate = data.get("plate", f"SEN-{floor}{slot}")
+651:             if not (floor and slot):
+652:                 return
+653:             if state == "OCCUPIED" and self.building[floor][slot]["status"] == "FREE":
+654:                 self.building[floor][slot].update(
+655:                     status="OCCUPIED",
+656:                     plate=plate,
+657:                     ai_assigned=False
+658:                 )
+659:                 self._log(f"[SENSOR] Slot {slot} (Floor {floor}) occupied by {plate}", "OK")
+660:                 
+661:                 # Database & Stats
+662:                 self.db.log_entry(plate, floor, slot)
+663:                 self.db.increment_heatmap(floor, slot)
+664:                 self.usage_count[floor][slot] += 1
+665:                 self.total_entries += 1
+666:                 
+667:                 self._check_alerts()
+668:                 self._refresh()
+669:                 
+670:                 # Broadcast update via socket client (background)
+671:                 if hasattr(self, 'socket_client'):
+672:                     bg_pool.submit(self.socket_client.broadcast_occupancy, {"event": "entry", "plate": plate, "floor": floor, "slot": slot})
+673:             elif state == "FREE" and self.building[floor][slot]["status"] == "OCCUPIED":
+674:                 cur_plate = self.building[floor][slot]["plate"]
+675:                 
+676:                 # Check how long the car has been inside (2s minimum to filter noise)
+677:                 sess = self.db.get_open_session(cur_plate)
+678:                 if sess:
+679:                     entry_dt = datetime.strptime(sess["entry_time"], "%Y-%m-%d %H:%M:%S")
+680:                     if (datetime.now() - entry_dt).total_seconds() < 1:
+681:                         self._log(f"[SENSOR] Instant flicker ignored for {cur_plate}", "INFO")
+682:                         return
+683: 
+684:                 ok, fl, sl, msg = building_exit(self.building, cur_plate)
+685:                 self._log(f"[SENSOR] {msg}", "OK" if ok else "ERR")
+686:                 if ok:
+687:                     self._process_exit_billing(cur_plate, skip_ui=False)
+688:                     self.total_exits += 1
+689:                     self._refresh()
+690:                     # Broadcast to Web/Mobile via socket client
+691:                     if hasattr(self, 'socket_client'):
+692:                         bg_pool.submit(self.socket_client.broadcast_occupancy, {"event": "exit", "plate": cur_plate, "floor": fl, "slot": sl})
+693: 
+694: 
+695:     # ══════════════════════════════════════════════════════════════════════════
+696:     #   BILLING — with Dynamic Pricing Engine
+697:     # ══════════════════════════════════════════════════════════════════════════
+698: 
+699:     def _process_exit_billing(self, plate, skip_ui=False):
+700:         """
+701:         Calculate fee using DynamicPricingEngine if enabled,
+702:         otherwise fallback to regular BillingManager.
+703:         """
+704: 
+705:         open_sess = self.db.get_open_session(plate)
+706:         if not open_sess:
+707:             self.db.log_exit(plate)
+708:             return
+709: 
+710:         is_vip  = bool(open_sess["is_vip"])
+711:         try:
+712:             vtype = open_sess["vehicle_type"]
+713:         except (IndexError, KeyError):
+714:             vtype = "car"
+715:             
+716:         floor = open_sess["floor"]
+717:         slot  = open_sess["slot"]
+718:         entry_t = open_sess["entry_time"]
+719:         exit_t  = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+720: 
+721:         # Occupancy الحالي لحساب الـ tier
+722:         total    = NUM_FLOORS * NUM_SLOTS
+723:         occupied = sum(
+724:             1 for f in self.building.values()
+725:             for s in f.values() if s["status"] == "OCCUPIED"
+726:         )
+727:         occ_pct = round((occupied / total) * 100, 1)
+728: 
+729:         if self.pricing_engine.enabled:
+730:             has_pre = self.db.has_confirmed_booking(plate)
+731:             result  = self.pricing_engine.calculate_dynamic_fee(
+732:                 entry_t, exit_t, plate, is_vip, self.db,
+733:                 occupancy_pct=occ_pct,
+734:                 has_prebooking=has_pre,
+735:                 vtype=vtype
+736:             )
+737:             fee        = result["final_fee"]
+738:             duration_m = result["duration_m"]
+739: 
+740:             # سجّل في pricing_log
+741:             self.db.log_pricing_decision(
+742:                 plate, entry_t, exit_t, occ_pct,
+743:                 result["tier"], result["multiplier"],
+744:                 result["base_fee"], fee,
+745:                 json.dumps({
+746:                     "loyalty": result.get("loyalty_discount",    0),
+747:                     "vip":     result.get("vip_discount",        0),
+748:                     "pre":     result.get("prebooking_discount", 0),
+749:                 })
+750:             )
